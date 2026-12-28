@@ -4,7 +4,7 @@
 
 I build small AI products that turn messy workflows into usable tools — from AI-assisted developer tools and backend APIs to mobile apps and experimental web experiences.
 
-**Let's connect:** [Portfolio](https://davidchung.vercel.app/) · [Email](mailto:dcetpn@gmail.com) · [GitHub](https://github.com/Giorno-Giovanna-Dio)
+**Let's connect:** [Portfolio](https://davidchung.app/) · [Email](mailto:dcetpn@gmail.com) · [GitHub](https://github.com/Giorno-Giovanna-Dio)
 
 I'm open to internship opportunities, hackathons, and interesting product collaborations.
 
@@ -28,7 +28,7 @@ See what a YC batch is doing before you open a single company page.
 
 **Tech:** Next.js · TypeScript · Tailwind CSS · Claude / GPT  
 **Highlights:** Regex-based batch analysis · zero LLM calls for theme assignment · live deployment  
-**Links:** [Live Demo](https://yc-batch-ai.vercel.app/) · [Portfolio](https://davidchung.vercel.app/)
+**Links:** [Live Demo](https://yc-batch-ai.vercel.app/) · [Portfolio](https://davidchung.app/)
 
 ---
 
@@ -38,17 +38,17 @@ Describe who to reach — the agent finds profiles, qualifies leads, and drafts 
 
 **Tech:** Laravel · PHP · Browser-Use · Docker · AWS EC2  
 **Highlights:** 3-stage Instagram outreach pipeline · CRM with workspace ACL · production deployment  
-**Links:** [Live Site](https://ezget.ai/) · [Portfolio](https://davidchung.vercel.app/)
+**Links:** [Live Site](https://ezget.ai/) · [Portfolio](https://davidchung.app/)
 
 ---
 
-### [Idea Palette](https://davidchung.vercel.app/)
+### [Idea Palette](https://davidchung.app/)
 
 Mash two real products into one narrow weekend MVP spec worth building.
 
 **Tech:** Next.js · TypeScript · Google Gemini  
 **Highlights:** Public beta shipped in 24h · structured JSON output · rate limits and fallbacks  
-**Links:** [Portfolio](https://davidchung.vercel.app/)
+**Links:** [Portfolio](https://davidchung.app/)
 
 ---
 
